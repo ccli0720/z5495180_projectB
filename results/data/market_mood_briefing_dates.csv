@@ -1,0 +1,13 @@
+briefing_date,availability,event_count,aggregate_mood,expanding_median,mood_standing,leading_sectors,estimated_seconds,prototype_status,unavailable_reason
+2021-01-07,available,1,0.0899453441482493,0.0780904143684963,above,Consumer,33.6,AI-generated historical prototype — not human verified,
+2021-06-18,available,3,0.1002234150141525,0.0780525501717409,above,"RealEstate, Tech, Utilities",52.8,AI-generated historical prototype — not human verified,
+2021-08-27,available,3,0.066312335910325,0.077524665845436,below,"Healthcare, Industrials, Tech",52.8,AI-generated historical prototype — not human verified,
+2021-12-07,unavailable,0,0.0625008599433676,0.0778419497483996,below,,0.0,AI-generated historical prototype — not human verified,"No headline in this window could be clearly linked to the fund's own holdings, so no briefing is published for this date."
+2022-02-10,available,1,0.1149235955216488,0.0780904143684963,above,Financials,33.6,AI-generated historical prototype — not human verified,
+2022-06-21,available,1,0.106554810240559,0.08043350564353074,above,Utilities,33.6,AI-generated historical prototype — not human verified,
+2022-09-20,available,1,0.1110648971277305,0.0821436751379575,above,Consumer,33.6,AI-generated historical prototype — not human verified,
+2022-10-06,available,3,0.1042942862568448,0.0823846809893851,above,"Consumer, Financials, Utilities",52.8,AI-generated historical prototype — not human verified,
+2023-01-19,available,1,0.1054276437498706,0.08333361356203366,above,Industrials,33.6,AI-generated historical prototype — not human verified,
+2023-04-11,available,1,0.0971170529824733,0.0845636032240191,above,Tech,33.6,AI-generated historical prototype — not human verified,
+2023-09-29,available,1,0.1043282905491356,0.0852577437536074,above,Tech,33.6,AI-generated historical prototype — not human verified,
+2023-10-04,available,1,0.1121620592671851,0.0853452902231166,above,Energy,33.6,AI-generated historical prototype — not human verified,

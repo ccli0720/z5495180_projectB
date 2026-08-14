@@ -1,0 +1,376 @@
+fund_name,asset_family,method,latest_rebalance_date,ticker,sector_or_asset_class,target_weight,holding_rank
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,ABBV,Healthcare,0.0166666666666666,1
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,ABT,Healthcare,0.0166666666666666,2
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,ADBE,Tech,0.0166666666666666,3
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,AEP,Utilities,0.0166666666666666,4
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,AMD,Tech,0.0166666666666666,5
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,AMGN,Healthcare,0.0166666666666666,6
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,AMT,RealEstate,0.0166666666666666,7
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,BA,Industrials,0.0166666666666666,8
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,CAT,Industrials,0.0166666666666666,9
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,CCI,RealEstate,0.0166666666666666,10
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,CMCSA,Comm,0.0166666666666666,11
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,COP,Energy,0.0166666666666666,12
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,CVX,Energy,0.0166666666666666,13
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,D,Utilities,0.0166666666666666,14
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,DD,Materials,0.0166666666666666,15
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,DIS,Consumer,0.0166666666666666,16
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,DOW,Materials,0.0166666666666666,17
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,DUK,Utilities,0.0166666666666666,18
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,EA,Comm,0.0166666666666666,19
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,GE,Industrials,0.0166666666666666,20
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,GILD,Healthcare,0.0166666666666666,21
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,GS,Financials,0.0166666666666666,22
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,INTC,Tech,0.0166666666666666,23
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,KO,Consumer,0.0166666666666666,24
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,MMM,Industrials,0.0166666666666666,25
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,MRK,Healthcare,0.0166666666666666,26
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,MS,Financials,0.0166666666666666,27
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,NEE,Utilities,0.0166666666666666,28
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,NEM,Materials,0.0166666666666666,29
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,NKE,Consumer,0.0166666666666666,30
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,NUE,Materials,0.0166666666666666,31
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,NVDA,Tech,0.0166666666666666,32
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,O,RealEstate,0.0166666666666666,33
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,OXY,Energy,0.0166666666666666,34
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,PLD,RealEstate,0.0166666666666666,35
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,PSA,RealEstate,0.0166666666666666,36
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,QCOM,Tech,0.0166666666666666,37
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,SBUX,Consumer,0.0166666666666666,38
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,SHW,Materials,0.0166666666666666,39
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,SLB,Energy,0.0166666666666666,40
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,SO,Utilities,0.0166666666666666,41
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,T,Comm,0.0166666666666666,42
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,TMUS,Comm,0.0166666666666666,43
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,TTWO,Comm,0.0166666666666666,44
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,UPS,Industrials,0.0166666666666666,45
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,USB,Financials,0.0166666666666666,46
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,V,Financials,0.0166666666666666,47
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,WFC,Financials,0.0166666666666666,48
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,WMT,Consumer,0.0166666666666666,49
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,XOM,Energy,0.0166666666666666,50
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,ADA-USD,Crypto,0.0166666666666666,51
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,BCH-USD,Crypto,0.0166666666666666,52
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,BTC-USD,Crypto,0.0166666666666666,53
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,EOS-USD,Crypto,0.0166666666666666,54
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,ETC-USD,Crypto,0.0166666666666666,55
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,ETH-USD,Crypto,0.0166666666666666,56
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,LTC-USD,Crypto,0.0166666666666666,57
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,TRX-USD,Crypto,0.0166666666666666,58
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,XLM-USD,Crypto,0.0166666666666666,59
+Combined Equal Weight,Combined,Equal Weight,2023-12-01,XRP-USD,Crypto,0.0166666666666666,60
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,ADBE,Tech,0.0999999999999804,1
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,GE,Industrials,0.0999999999999804,2
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,NVDA,Tech,0.0999999999999804,3
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,SO,Utilities,0.0999999999999804,4
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,TTWO,Comm,0.0999999999999804,5
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,V,Financials,0.0999999999999804,6
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,BTC-USD,Crypto,0.0999999999999804,7
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,INTC,Tech,0.0999999999999343,8
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,BA,Industrials,0.0534948689933696,9
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,BCH-USD,Crypto,0.0533434123857832,10
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,WMT,Consumer,0.0383892741951841,11
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,MRK,Healthcare,0.0352999803208937,12
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,TMUS,Comm,0.0139757338123204,13
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,XRP-USD,Crypto,0.003312845238377,14
+Combined Maximum Sharpe,Combined,Maximum Sharpe,2023-12-01,ABBV,Healthcare,0.0021838850541536,15
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,ABBV,Healthcare,0.1,1
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,KO,Consumer,0.1,2
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,MRK,Healthcare,0.1,3
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,V,Financials,0.1,4
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,WMT,Consumer,0.1,5
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,TMUS,Comm,0.0892775849842496,6
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,O,RealEstate,0.0832118343651941,7
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,EA,Comm,0.0496979344875938,8
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,DUK,Utilities,0.0419683809589377,9
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,CVX,Energy,0.0403179805895361,10
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,T,Comm,0.0350603713950239,11
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,ABT,Healthcare,0.0307219776406423,12
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,AMGN,Healthcare,0.0236814560198082,13
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,GE,Industrials,0.0182106497756255,14
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,BTC-USD,Crypto,0.0160447114302112,15
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,TRX-USD,Crypto,0.0157961713837333,16
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,OXY,Energy,0.0123446858830553,17
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,NVDA,Tech,0.0117117502304464,18
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,AMD,Tech,0.0091902089825411,19
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,DOW,Materials,0.0068250810038153,20
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,NEM,Materials,0.0067673634904879,21
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,DD,Materials,0.0046363700246019,22
+Combined Minimum Variance,Combined,Minimum Variance,2023-12-01,XOM,Energy,0.0045354873544956,23
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,MRK,Healthcare,0.0380584557971395,1
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,ABBV,Healthcare,0.0374296067217346,2
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,WMT,Consumer,0.0336922985102857,3
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,KO,Consumer,0.0319355622941376,4
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,TMUS,Comm,0.0316740680947674,5
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,AMGN,Healthcare,0.0251986488668548,6
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,GILD,Healthcare,0.0237660934326095,7
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,DUK,Utilities,0.0235233225550177,8
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,ABT,Healthcare,0.0228866741082483,9
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,T,Comm,0.0221943895321719,10
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,SO,Utilities,0.0216692400944797,11
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,EA,Comm,0.0214398054213109,12
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,O,RealEstate,0.0210438481448337,13
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,V,Financials,0.0209502048460587,14
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,AEP,Utilities,0.0198301274751257,15
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,CVX,Energy,0.0191549810389069,16
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,XOM,Energy,0.0187786705084578,17
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,D,Utilities,0.018276450674678,18
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,PSA,RealEstate,0.0179617048654575,19
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,NEM,Materials,0.0177764858769516,20
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,GE,Industrials,0.0173512389882445,21
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,NEE,Utilities,0.0171627936505795,22
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,CMCSA,Comm,0.016775013387413,23
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,SBUX,Consumer,0.0163097968405753,24
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,OXY,Energy,0.0162043618812857,25
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,COP,Energy,0.0154836882769786,26
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,DOW,Materials,0.0152647125723927,27
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,UPS,Industrials,0.0151747424201148,28
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,GS,Financials,0.015137254933122,29
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,TTWO,Comm,0.0149442594737682,30
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,SHW,Materials,0.0147911411838903,31
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,DD,Materials,0.0145091905098619,32
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,CCI,RealEstate,0.0143542419533366,33
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,WFC,Financials,0.0141824982160546,34
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,AMT,RealEstate,0.0141708292414874,35
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,SLB,Energy,0.0140798995277585,36
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,BA,Industrials,0.0140614082762238,37
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,CAT,Industrials,0.0140256918764901,38
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,DIS,Consumer,0.0137082265635108,39
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,MS,Financials,0.0135959055052327,40
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,NKE,Consumer,0.0135399468984889,41
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,INTC,Tech,0.0131248074430898,42
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,TRX-USD,Crypto,0.0130231415233214,43
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,MMM,Industrials,0.0129300422798776,44
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,ADBE,Tech,0.0125848386770336,45
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,BTC-USD,Crypto,0.0124661720294869,46
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,AMD,Tech,0.0123979131160985,47
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,PLD,RealEstate,0.0123576769906827,48
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,NVDA,Tech,0.0118838413899701,49
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,NUE,Materials,0.0115082359997324,50
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,QCOM,Tech,0.0111019719445428,51
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,ETH-USD,Crypto,0.0109352057937177,52
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,USB,Financials,0.0091513968093113,53
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,BCH-USD,Crypto,0.0089331827690137,54
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,LTC-USD,Crypto,0.0085370892378183,55
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,EOS-USD,Crypto,0.008205083118598,56
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,ADA-USD,Crypto,0.0079194564034852,57
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,ETC-USD,Crypto,0.0071084096384834,58
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,XLM-USD,Crypto,0.0069403567961767,59
+Combined Risk Parity,Combined,Risk Parity,2023-12-01,XRP-USD,Crypto,0.0068236970035198,60
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,ADA-USD,Crypto,0.1,1
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,BCH-USD,Crypto,0.1,2
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,BTC-USD,Crypto,0.1,3
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,EOS-USD,Crypto,0.1,4
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,ETC-USD,Crypto,0.1,5
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,ETH-USD,Crypto,0.1,6
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,LTC-USD,Crypto,0.1,7
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,TRX-USD,Crypto,0.1,8
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,XLM-USD,Crypto,0.1,9
+Crypto Equal Weight,Crypto,Equal Weight,2023-12-01,XRP-USD,Crypto,0.1,10
+Crypto Maximum Sharpe,Crypto,Maximum Sharpe,2023-12-01,BTC-USD,Crypto,0.2499999999999999,1
+Crypto Maximum Sharpe,Crypto,Maximum Sharpe,2023-12-01,TRX-USD,Crypto,0.2499999999999999,2
+Crypto Maximum Sharpe,Crypto,Maximum Sharpe,2023-12-01,BCH-USD,Crypto,0.2251841181481688,3
+Crypto Maximum Sharpe,Crypto,Maximum Sharpe,2023-12-01,ETH-USD,Crypto,0.2031590048786353,4
+Crypto Maximum Sharpe,Crypto,Maximum Sharpe,2023-12-01,XRP-USD,Crypto,0.0716568769731954,5
+Crypto Minimum Variance,Crypto,Minimum Variance,2023-12-01,BTC-USD,Crypto,0.25,1
+Crypto Minimum Variance,Crypto,Minimum Variance,2023-12-01,ETH-USD,Crypto,0.25,2
+Crypto Minimum Variance,Crypto,Minimum Variance,2023-12-01,TRX-USD,Crypto,0.25,3
+Crypto Minimum Variance,Crypto,Minimum Variance,2023-12-01,EOS-USD,Crypto,0.0871904695686778,4
+Crypto Minimum Variance,Crypto,Minimum Variance,2023-12-01,BCH-USD,Crypto,0.053162908217717,5
+Crypto Minimum Variance,Crypto,Minimum Variance,2023-12-01,ADA-USD,Crypto,0.0450465637570482,6
+Crypto Minimum Variance,Crypto,Minimum Variance,2023-12-01,XLM-USD,Crypto,0.0336030071651191,7
+Crypto Minimum Variance,Crypto,Minimum Variance,2023-12-01,LTC-USD,Crypto,0.0309970512914377,8
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,TRX-USD,Crypto,0.155136584909541,1
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,BTC-USD,Crypto,0.1327869990816902,2
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,ETH-USD,Crypto,0.1166765145181444,3
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,EOS-USD,Crypto,0.090961510755806,4
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,BCH-USD,Crypto,0.0903558050466229,5
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,LTC-USD,Crypto,0.0894032545499085,6
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,ADA-USD,Crypto,0.0882531750849584,7
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,ETC-USD,Crypto,0.0868431077884605,8
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,XLM-USD,Crypto,0.0766854696923992,9
+Crypto Risk Parity,Crypto,Risk Parity,2023-12-01,XRP-USD,Crypto,0.0728975785724686,10
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,ABBV,Healthcare,0.02,1
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,ABT,Healthcare,0.02,2
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,ADBE,Tech,0.02,3
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,AEP,Utilities,0.02,4
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,AMD,Tech,0.02,5
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,AMGN,Healthcare,0.02,6
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,AMT,RealEstate,0.02,7
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,BA,Industrials,0.02,8
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,CAT,Industrials,0.02,9
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,CCI,RealEstate,0.02,10
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,CMCSA,Comm,0.02,11
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,COP,Energy,0.02,12
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,CVX,Energy,0.02,13
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,D,Utilities,0.02,14
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,DD,Materials,0.02,15
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,DIS,Consumer,0.02,16
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,DOW,Materials,0.02,17
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,DUK,Utilities,0.02,18
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,EA,Comm,0.02,19
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,GE,Industrials,0.02,20
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,GILD,Healthcare,0.02,21
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,GS,Financials,0.02,22
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,INTC,Tech,0.02,23
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,KO,Consumer,0.02,24
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,MMM,Industrials,0.02,25
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,MRK,Healthcare,0.02,26
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,MS,Financials,0.02,27
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,NEE,Utilities,0.02,28
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,NEM,Materials,0.02,29
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,NKE,Consumer,0.02,30
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,NUE,Materials,0.02,31
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,NVDA,Tech,0.02,32
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,O,RealEstate,0.02,33
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,OXY,Energy,0.02,34
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,PLD,RealEstate,0.02,35
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,PSA,RealEstate,0.02,36
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,QCOM,Tech,0.02,37
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,SBUX,Consumer,0.02,38
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,SHW,Materials,0.02,39
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,SLB,Energy,0.02,40
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,SO,Utilities,0.02,41
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,T,Comm,0.02,42
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,TMUS,Comm,0.02,43
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,TTWO,Comm,0.02,44
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,UPS,Industrials,0.02,45
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,USB,Financials,0.02,46
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,V,Financials,0.02,47
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,WFC,Financials,0.02,48
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,WMT,Consumer,0.02,49
+Equity Equal Weight,Equity,Equal Weight,2023-12-01,XOM,Energy,0.02,50
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,ADBE,Tech,0.0999999999999974,1
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,GE,Industrials,0.0999999999999974,2
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,INTC,Tech,0.0999999999999974,3
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,NVDA,Tech,0.0999999999999974,4
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,SO,Utilities,0.0999999999999974,5
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,TTWO,Comm,0.0999999999999974,6
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,V,Financials,0.0999999999999974,7
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,WMT,Consumer,0.0999999999999974,8
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,BA,Industrials,0.0773894130882657,9
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,MRK,Healthcare,0.0682507566781741,10
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,TMUS,Comm,0.0499895101565155,11
+Equity Maximum Sharpe,Equity,Maximum Sharpe,2023-12-01,CMCSA,Comm,0.0043703200770505,12
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,ABBV,Healthcare,0.1,1
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,KO,Consumer,0.1,2
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,MRK,Healthcare,0.1,3
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,V,Financials,0.1,4
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,WMT,Consumer,0.1,5
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,TMUS,Comm,0.0919289397967376,6
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,O,RealEstate,0.0828878844681101,7
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,EA,Comm,0.0539394873071686,8
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,DUK,Utilities,0.0420585821477228,9
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,CVX,Energy,0.0366267815064898,10
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,T,Comm,0.0365810312354779,11
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,ABT,Healthcare,0.0356199417709186,12
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,AMGN,Healthcare,0.0269201165083189,13
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,GE,Industrials,0.0173631716052863,14
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,OXY,Energy,0.0134897855695899,15
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,NVDA,Tech,0.0131300224302844,16
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,AMD,Tech,0.0116353415358647,17
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,NEM,Materials,0.0096950892873265,18
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,DOW,Materials,0.0096451493139017,19
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,DD,Materials,0.0088044702039594,20
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,XOM,Energy,0.0078081878101679,21
+Equity Minimum Variance,Equity,Minimum Variance,2023-12-01,CMCSA,Comm,0.0018660175026743,22
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,MRK,Healthcare,0.0415956603137467,1
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,ABBV,Healthcare,0.0389709742173323,2
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,WMT,Consumer,0.0381481525752964,3
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,TMUS,Comm,0.0345641846328298,4
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,KO,Consumer,0.0344518187798878,5
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,AMGN,Healthcare,0.0271325341370325,6
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,GILD,Healthcare,0.0259329176627786,7
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,ABT,Healthcare,0.0250176629368722,8
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,T,Comm,0.0247725350021338,9
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,DUK,Utilities,0.0246851866225501,10
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,V,Financials,0.0239442281987872,11
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,EA,Comm,0.023701649586905,12
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,SO,Utilities,0.0233218021345282,13
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,O,RealEstate,0.022199222545126,14
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,AEP,Utilities,0.0209088460110601,15
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,CVX,Energy,0.0206148370181466,16
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,NEM,Materials,0.0203205423559168,17
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,XOM,Energy,0.0201167231233099,18
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,D,Utilities,0.0194900844203372,19
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,PSA,RealEstate,0.0194409300825556,20
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,GE,Industrials,0.0193831171207071,21
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,CMCSA,Comm,0.0185441112039738,22
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,OXY,Energy,0.0181220598106117,23
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,NEE,Utilities,0.017965758453061,24
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,SBUX,Consumer,0.0176325732853221,25
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,TTWO,Comm,0.0174511704874361,26
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,COP,Energy,0.0169843690288122,27
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,DOW,Materials,0.0167793179581159,28
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,SHW,Materials,0.0166192976434534,29
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,GS,Financials,0.0164863034242979,30
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,UPS,Industrials,0.0164502823861315,31
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,DD,Materials,0.016315382037598,32
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,DIS,Consumer,0.015949618498715,33
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,WFC,Financials,0.0158025367499335,34
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,AMT,RealEstate,0.0157490563311418,35
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,BA,Industrials,0.0157165500961663,36
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,CAT,Industrials,0.015684209073061,37
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,SLB,Energy,0.0156059048301214,38
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,CCI,RealEstate,0.0152648365955914,39
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,NKE,Consumer,0.015242569236987,40
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,MS,Financials,0.0151760957890547,41
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,INTC,Tech,0.0146995910012873,42
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,MMM,Industrials,0.0146013873261754,43
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,AMD,Tech,0.0144199823655633,44
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,ADBE,Tech,0.0143321157747043,45
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,NVDA,Tech,0.0139975901785482,46
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,PLD,RealEstate,0.0135314168593439,47
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,NUE,Materials,0.0130639311620986,48
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,QCOM,Tech,0.012819121029305,49
+Equity Risk Parity,Equity,Risk Parity,2023-12-01,USB,Financials,0.0102792519055459,50
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,MRK,Healthcare,0.0429211605269979,1
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,ABBV,Healthcare,0.0402128353693384,2
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,WMT,Consumer,0.0351082482011414,3
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,KO,Consumer,0.0317064634340461,4
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,TMUS,Comm,0.0298820039863149,5
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,DUK,Utilities,0.0296023766148681,6
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,AMGN,Healthcare,0.02799714788552,7
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,SO,Utilities,0.0279674114147903,8
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,GILD,Healthcare,0.0267593040606134,9
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,ABT,Healthcare,0.0258148835437275,10
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,AEP,Utilities,0.0250738041265715,11
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,CVX,Energy,0.023571405085266,12
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,D,Utilities,0.023372430927435,13
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,XOM,Energy,0.0230018519821559,14
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,NEE,Utilities,0.0215444653520841,15
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,T,Comm,0.0214167641316724,16
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,GE,Industrials,0.0210819090857825,17
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,OXY,Energy,0.0207211152045165,18
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,EA,Comm,0.0204909444548396,19
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,NEM,Materials,0.0198346731662243,20
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,COP,Energy,0.0194202574652114,21
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,INTC,Tech,0.0184475830469533,22
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,AMD,Tech,0.018096681887342,23
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,V,Financials,0.0180296093198911,24
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,ADBE,Tech,0.0179864117286838,25
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,O,RealEstate,0.0179538450224775,26
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,UPS,Industrials,0.0178920323052364,27
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,SLB,Energy,0.0178440947240616,28
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,NVDA,Tech,0.0175665912917831,29
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,BA,Industrials,0.0170939936134192,30
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,CAT,Industrials,0.0170588181303118,31
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,DOW,Materials,0.0163781203189432,32
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,SBUX,Consumer,0.0162274898660959,33
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,SHW,Materials,0.0162219261295513,34
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,QCOM,Tech,0.0160876448709586,35
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,CMCSA,Comm,0.0160320635596155,36
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,DD,Materials,0.0159252772209407,37
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,MMM,Industrials,0.0158810947805642,38
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,PSA,RealEstate,0.0157230481871834,39
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,TTWO,Comm,0.0150871762667336,40
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,DIS,Consumer,0.0146786443684567,41
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,NKE,Consumer,0.0140279376029801,42
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,NUE,Materials,0.0127515693394291,43
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,AMT,RealEstate,0.012737208073157,44
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,GS,Financials,0.0124139148441765,45
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,CCI,RealEstate,0.0123455904806389,46
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,WFC,Financials,0.0118990498043681,47
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,MS,Financials,0.011427350082295,48
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,PLD,RealEstate,0.0109436697944424,49
+Equity Risk Parity + Sentiment,Equity,Risk Parity + Sentiment,2023-12-01,USB,Financials,0.0077401073201902,50

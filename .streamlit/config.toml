@@ -1,0 +1,16 @@
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+# Lightrade design system. These match src/app_charts.py and the static
+# report figures, so widgets, charts, and the written report share one visual
+# language instead of the default Streamlit salmon accent.
+[theme]
+base = "light"
+primaryColor = "#009E73"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F9F8"
+textColor = "#1F2A37"
+font = "sans serif"

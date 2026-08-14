@@ -1,0 +1,10 @@
+# Build / reproduction-only dependencies (NOT needed by the deployed app).
+# Install alongside requirements.txt to run scripts/run_part_b.py end to end:
+#     pip install -r requirements.txt -r requirements-dev.txt
+# Keep these OUT of the deployed app so Streamlit cold starts stay fast - the app
+# should load precomputed artifacts from results/, not score sentiment at runtime.
+nltk>=3.8
+# statsmodels: Newey-West HAC standard errors for the mood-period study in
+# src/sentiment_link.py. Build-time only - the deployed app reads precomputed
+# artifacts and never imports the estimation stack.
+statsmodels>=0.14,<0.15

@@ -1,0 +1,8 @@
+metric,base_fund,fused_fund,base_value,fused_value,difference_fused_minus_base,better_direction,fusion_effect,live_start_date,live_end_date,n_live_observations,tilt_strength
+annualised_return,Equity Risk Parity,Equity Risk Parity + Sentiment,0.09911020135556292,0.09120197368751426,-0.007908227668048662,higher,reduced,2021-01-04,2023-12-29,753,0.25
+annualised_volatility,Equity Risk Parity,Equity Risk Parity + Sentiment,0.14528355418055863,0.14562586575432918,0.0003423115737705429,lower,reduced,2021-01-04,2023-12-29,753,0.25
+sharpe_ratio,Equity Risk Parity,Equity Risk Parity + Sentiment,0.7231607531673061,0.6722118514246708,-0.05094890174263533,higher,reduced,2021-01-04,2023-12-29,753,0.25
+max_drawdown,Equity Risk Parity,Equity Risk Parity + Sentiment,-0.18493156214345075,-0.18517215092086703,-0.00024058877741628404,higher,reduced,2021-01-04,2023-12-29,753,0.25
+final_growth_of_1,Equity Risk Parity,Equity Risk Parity + Sentiment,1.3262797237419852,1.2979685716332947,-0.028311152108690507,higher,reduced,2021-01-04,2023-12-29,753,0.25
+average_turnover,Equity Risk Parity,Equity Risk Parity + Sentiment,0.03181339031203831,0.06813577785919256,0.03632238754715425,lower,reduced,2021-01-04,2023-12-29,753,0.25
+max_turnover,Equity Risk Parity,Equity Risk Parity + Sentiment,0.05908016079256147,0.10334833521861375,0.044268174426052284,lower,reduced,2021-01-04,2023-12-29,753,0.25
