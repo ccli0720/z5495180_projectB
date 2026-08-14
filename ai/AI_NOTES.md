@@ -108,13 +108,22 @@ it scoring exactly neutral, is a noisy signal.
 
 ## Limitations of this log
 
-This log was curated near the end of the project, not written continuously. Entries 6
-to 11 quote prompts from a session I still have; entries 1 to 5 are reconstructions and
-are labelled as such. Reconstruction is a real weakness - I am reporting what I found
-and changed, which the artifacts corroborate, but the exact wording of my early prompts
-is gone. Eleven entries out of many more interactions is a curation, and I chose the
-ones where something went wrong, which makes the log look more adversarial than the
-average interaction really was.
+This log was curated near the end of the project, not written continuously. That is
+still its main weakness, but a different one from the one I first assumed. My first
+draft described the early entries as reconstructions on the belief that those sessions
+were gone; they were not. The Claude Code history for Project B survives in full, so I
+rebuilt the log from it and every one of the twenty-seven entries now quotes the prompt
+I actually sent, as a material verbatim excerpt with omissions marked. Exactly one
+passage is still labelled as reconstructed - the guided-screener complaint scenario in
+entry 26, which I worked through outside the Claude session and which therefore has no
+original prompt to quote.
+
+What remains a genuine limitation is selection. Twenty-seven entries out of ninety-three
+substantive prompts is a curation, and I chose the ones where something went wrong,
+which makes the log look more adversarial than the average interaction really was.
+Writing it at the end also means the "what I decided" sections are reconstructed
+reasoning even where the prompt is verbatim: the artifacts and test output corroborate
+what changed, but my state of mind at the time is recalled, not recorded.
 
 I have also not read every line of generated code with equal care. I read the method
 code - backtest, optimisers, lag, fusion, briefing selection - closely, because that is
