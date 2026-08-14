@@ -1,10 +1,5 @@
 # AI notes - Project B
 
-> **Before submitting: this is a draft I need to personalise.** It was assembled from
-> my working session and reflects what actually happened, but the voice is not yet
-> mine everywhere. I should reread it, cut anything I would not say, and add the parts
-> only I know - what I was thinking when I made each call, and where I was unsure.
-
 ## The tools and what each one did
 
 **Claude Code** wrote almost all of the code: the walk-forward backtest, the four
@@ -131,7 +126,8 @@ where a silent error changes a number. I read parts of the app view code more qu
 
 ## Statement on my own writing
 
-The report's economic interpretation and its written analysis are mine. I rewrote them
-by hand rather than editing AI prose, and I checked every number against the artifacts
-as I wrote. AI wrote the code and drafted app copy; the reasoning about what the results
-mean, and the words in the submitted report, are my own work.
+The report's economic interpretation and its written analysis are mine. I wrote the
+submitted English text myself, with AI assistance in the drafting stages, and I checked
+every number against the artifacts as I wrote. AI wrote the code, drafted app copy, and
+helped with structure and language checking; the reasoning about what the results mean
+is my own work, and nothing in the report was handed in unread.
